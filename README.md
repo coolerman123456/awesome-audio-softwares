@@ -32,7 +32,7 @@ Digital audio workstations for multitrack recording, MIDI, mixing, and arranging
 ### Open source / free
 
 - [Ardour](https://ardour.org/) - Professional open-source DAW for audio/MIDI recording, mixing, automation, and plugin hosting (LV2, VST2/VST3, AU, LADSPA). Linux, macOS, Windows. The 9.x series (from 9.0, Feb 2026) adds Region FX, piano-roll editing, multi-touch support, and keys & scales; point releases continue through 9.10.
-- [SoundCraft](https://getartcraft.com/apps/soundcraft) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/storytold/soundcraft.svg) - Open-source (Apache-2.0) DAW written from scratch in pure Rust by the ArtCraft team: multitrack editing, mixer with plugins, sends and automation, MIDI, recording and bouncing. macOS, Windows, Linux, FreeBSD and a WebAssembly build; `soundcraft-cli mcp` lets AI agents drive it. Pre-alpha. ([GitHub](https://github.com/storytold/soundcraft))
+- [SoundCraft](https://getartcraft.com/apps/soundcraft) ![](https://shvyac.github.io/b/storytold/soundcraft.svg) - Open-source (Apache-2.0) DAW written from scratch in pure Rust by the ArtCraft team: multitrack editing, mixer with plugins, sends and automation, MIDI, recording and bouncing. macOS, Windows, Linux, FreeBSD and a WebAssembly build; `soundcraft-cli mcp` lets AI agents drive it. Pre-alpha. ([GitHub](https://github.com/storytold/soundcraft))
 - [LMMS](https://lmms.io/) - Open-source DAW focused on electronic music: pattern sequencing, piano roll, built-in synths/effects, VST/SoundFont support. The 1.3 series is in alpha (1.3.0-alpha.2, Sep 2026) on the way to a stable release. ([GitHub](https://github.com/LMMS/lmms) ![](https://shvyac.github.io/b/LMMS/lmms.svg))
 - [Qtractor](https://qtractor.sourceforge.io/) - Qt-based Linux DAW for MIDI and audio with JACK-friendly routing.
 - [Zrythm](https://www.zrythm.org/) - Modern GPL DAW with timeline editing, automation, and LV2/VST/CLAP plugin support. v2 (C++/Qt rewrite) is in alpha testing as of 2026.
@@ -107,7 +107,8 @@ Instruments, modular environments, and drum machines.
 - [Vital](https://vital.audio/) - Spectral warping wavetable synthesizer (free + paid tiers).
 - [ZynAddSubFX](https://zynaddsubfx.sourceforge.io/) - Classic open-source softsynth (additive / subtractive / pad). ([GitHub](https://github.com/zynaddsubfx/zynaddsubfx) ![](https://shvyac.github.io/b/zynaddsubfx/zynaddsubfx.svg))
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) ![](https://shvyac.github.io/b/hydrogen-music/hydrogen.svg) - Open-source drum machine / pattern sequencer (Linux-focused; cross-builds available).
-- [Furnace](https://github.com/tildearrow/furnace) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tildearrow/furnace.svg) - Free, open-source multi-system chiptune tracker emulating dozens of sound chips (Genesis, NES, Game Boy, C64, OPL, etc.); compatible with DefleMask modules. Windows, macOS, Linux.
+- [Furnace](https://github.com/tildearrow/furnace) ![](https://shvyac.github.io/b/tildearrow/furnace.svg) - Free, open-source multi-system chiptune tracker emulating dozens of sound chips (Genesis, NES, Game Boy, C64, OPL, etc.); compatible with DefleMask modules. Windows, macOS, Linux.
+- [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/surge-synthesizer/shortcircuit-xt.svg) - Free, open-source sampler instrument from the Surge Synth Team, reviving Vember Audio's Shortcircuit.
 
 ---
 
@@ -121,7 +122,7 @@ Real-time visuals driven by audio or MIDI.
 - [G-Force](https://www.soundspectrum.com/g-force/) - Music visualization plugin by Andy O'Meara (SoundSpectrum) known for detailed, organic 3D visuals.
 - [harmony_visualizer](https://github.com/Frieve-A/harmony_visualizer) ![](https://shvyac.github.io/b/Frieve-A/harmony_visualizer.svg) - Tool by Frieve-A for visualizing the harmony of MIDI input.
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free, zero-upload browser audio visualizer using Web Audio API, Canvas 2D, and WebCodecs to export 1080p MP4, 32-bit RGBA transparent PNG-in-MOV overlays, GIF, and vector SVG soundwaves (core container primitives MIT open-source on [GitHub](https://github.com/soler-yang/webcodecs-audio-visualizer-starter)).
-- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) - Turn an MP3 into a waveform or spectrum video in the browser. Exports MP4 with the original MP3 audio, up to 5 minutes and 24 MB.
+- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) ![](https://shvyac.github.io/b/new.svg) - Turn an MP3 into a waveform or spectrum video in the browser. Exports MP4 with the original MP3 audio, up to 5 minutes and 24 MB.
 
 ---
 
@@ -139,14 +140,15 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 - [DIP Bench](https://github.com/Frieve-A/dipbench) ![](https://shvyac.github.io/b/Frieve-A/dipbench.svg) - Digital piano benchmark tool by Frieve-A.
 - [Audio Review](https://github.com/Frieve-A/audioreview) ![](https://shvyac.github.io/b/Frieve-A/audioreview.svg) - Source for an audio equipment review site by Frieve-A with objective evaluations of headphones, speakers, and amplifiers.
 - [ABX Blind Test](https://theaudiostuff.com/tools/abx-test/) - Browser-based ABX tester with built-in test pairs or two files of your own, level matching and a fixed round count; runs locally, no upload.
-- [ToneSeam WAV Loop Point Checker](https://toneseam.com/wav-loop-checker/) - Free browser tool for inspecting WAV loop points and MIDI root notes locally. Includes matching test files with and without loop markers.
+- [ToneSeam WAV Loop Point Checker](https://toneseam.com/wav-loop-checker/) ![](https://shvyac.github.io/b/new.svg) - Free browser tool for inspecting WAV loop points and MIDI root notes locally. Includes matching test files with and without loop markers.
+- [NeuralNote](https://github.com/DamRsn/NeuralNote) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/DamRsn/NeuralNote.svg) - Open-source (Apache-2.0) audio plugin for audio-to-MIDI transcription using deep learning.
 
 ---
 
 ## DJ & live
 
 - [Mixxx](https://mixxx.org/) - Free, open-source DJ software with beatmatching, effects, MIDI/HID controllers, and library management. ([GitHub](https://github.com/mixxxdj/mixxx) ![](https://shvyac.github.io/b/mixxxdj/mixxx.svg))
-- [Sonic Pi](https://sonic-pi.net/) ![](https://shvyac.github.io/b/new.svg) - Free, open-source live-coding music synth for performance and education; write code to make music in real time. v5 released Aug 2026. Windows, macOS, Linux, Raspberry Pi. ([GitHub](https://github.com/sonic-pi-net/sonic-pi) ![](https://shvyac.github.io/b/sonic-pi-net/sonic-pi.svg))
+- [Sonic Pi](https://sonic-pi.net/) - Free, open-source live-coding music synth for performance and education; write code to make music in real time. v5 released Aug 2026. Windows, macOS, Linux, Raspberry Pi. ([GitHub](https://github.com/sonic-pi-net/sonic-pi) ![](https://shvyac.github.io/b/sonic-pi-net/sonic-pi.svg))
 
 ---
 
@@ -164,7 +166,7 @@ Low-latency audio plumbing used under many Linux (and some cross-platform) tools
 - [JACK](https://jackaudio.org/) - Professional low-latency audio connection kit; still central to many Linux studio graphs.
 - [PipeWire](https://pipewire.org/) - Modern Linux multimedia server that can replace/bridge PulseAudio and JACK for apps and pro-audio graphs.
 - [SonoBus](https://sonobus.net/) - Open-source, low-latency peer-to-peer network audio streaming for remote jamming and collaboration; standalone and plugin. Last release v1.7.2 (Dec 2023). ([GitHub](https://github.com/sonosaurus/sonobus) ![](https://shvyac.github.io/b/sonosaurus/sonobus.svg))
-- [MicDrop](https://github.com/maskarauder/MicDrop) - Open-source audio bridge for checking a Windows 11 mix on up to four Android phones or iPhones over Wi-Fi. Free desktop and developer builds, paid store apps.
+- [MicDrop](https://github.com/maskarauder/MicDrop) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/maskarauder/MicDrop.svg) - Open-source audio bridge for checking a Windows 11 mix on up to four Android phones or iPhones over Wi-Fi. Free desktop and developer builds, paid store apps.
 
 ---
 
@@ -174,8 +176,8 @@ Building blocks for apps, plugins, and research code.
 
 - [JUCE](https://juce.com/) - See [Plugin hosts & formats](#plugin-hosts--formats).
 - [librosa](https://librosa.org/) / [aubio](https://aubio.org/) - See [Audio analysis & metering](#audio-analysis--metering).
-- [Pedalboard](https://spotify.github.io/pedalboard/) ![](https://shvyac.github.io/b/new.svg) - Spotify's Python library for reading/writing audio and applying studio effects; hosts VST3/AU plugins and is fast enough for ML data augmentation. GPL-3.0. ([GitHub](https://github.com/spotify/pedalboard) ![](https://shvyac.github.io/b/spotify/pedalboard.svg))
-- [FAUST](https://faust.grame.fr/) ![](https://shvyac.github.io/b/new.svg) - Functional programming language for DSP and sound synthesis by GRAME; compiles to C++, Rust, WebAssembly, JSFX, and more, and generates plugins and standalone apps from one source. ([GitHub](https://github.com/grame-cncm/faust) ![](https://shvyac.github.io/b/grame-cncm/faust.svg))
+- [Pedalboard](https://spotify.github.io/pedalboard/) - Spotify's Python library for reading/writing audio and applying studio effects; hosts VST3/AU plugins and is fast enough for ML data augmentation. GPL-3.0. ([GitHub](https://github.com/spotify/pedalboard) ![](https://shvyac.github.io/b/spotify/pedalboard.svg))
+- [FAUST](https://faust.grame.fr/) - Functional programming language for DSP and sound synthesis by GRAME; compiles to C++, Rust, WebAssembly, JSFX, and more, and generates plugins and standalone apps from one source. ([GitHub](https://github.com/grame-cncm/faust) ![](https://shvyac.github.io/b/grame-cncm/faust.svg))
 
 ---
 

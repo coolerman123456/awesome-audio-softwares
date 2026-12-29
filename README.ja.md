@@ -32,7 +32,7 @@
 ### オープンソース / 無料
 
 - [Ardour](https://ardour.org/) - プロ向けオープンソース DAW。オーディオ/MIDI 録音・ミキシング・オートメーション、プラグインホスト（LV2、VST2/VST3、AU、LADSPA）。Linux / macOS / Windows。9.x 系（2026年2月の 9.0 から）で Region FX、ピアノロール編集、マルチタッチ対応、キー/スケール対応を追加。9.10 までポイントリリースが続いている。
-- [SoundCraft](https://getartcraft.com/apps/soundcraft) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/storytold/soundcraft.svg) - ArtCraft チームが純 Rust でゼロから書いたオープンソース(Apache-2.0)の DAW。マルチトラック編集、プラグイン・センド・オートメーション付きミキサー、MIDI、録音、バウンス。macOS・Windows・Linux・FreeBSD とブラウザ(WebAssembly)で動作し、`soundcraft-cli mcp` で AI エージェントから操作可能。プレアルファ。 ([GitHub](https://github.com/storytold/soundcraft))
+- [SoundCraft](https://getartcraft.com/apps/soundcraft) ![](https://shvyac.github.io/b/storytold/soundcraft.svg) - ArtCraft チームが純 Rust でゼロから書いたオープンソース(Apache-2.0)の DAW。マルチトラック編集、プラグイン・センド・オートメーション付きミキサー、MIDI、録音、バウンス。macOS・Windows・Linux・FreeBSD とブラウザ(WebAssembly)で動作し、`soundcraft-cli mcp` で AI エージェントから操作可能。プレアルファ。 ([GitHub](https://github.com/storytold/soundcraft))
 - [LMMS](https://lmms.io/) - エレクトロニック向けオープンソース DAW。パターンシーケンス、ピアノロール、内蔵シンセ/エフェクト、VST/SoundFont。1.3 系はアルファ版（1.3.0-alpha.2、2026年9月）で安定版に向けて開発中。([GitHub](https://github.com/LMMS/lmms) ![](https://shvyac.github.io/b/LMMS/lmms.svg))
 - [Qtractor](https://qtractor.sourceforge.io/) - Qt ベースの Linux DAW。MIDI/オーディオ、JACK 親和のルーティング。
 - [Zrythm](https://www.zrythm.org/) - タイムライン編集・オートメーション・LV2/VST/CLAP 対応の現代的 GPL DAW。v2（C++/Qt で書き直し）は 2026 年時点でアルファテスト中。
@@ -105,7 +105,8 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [Vital](https://vital.audio/) - スペクトルワーピング型ウェーブテーブルシンセ（無料＋有料ティア）。
 - [ZynAddSubFX](https://zynaddsubfx.sourceforge.io/) - 定番オープンソースソフトシンセ（加算/減算/パッド）。([GitHub](https://github.com/zynaddsubfx/zynaddsubfx) ![](https://shvyac.github.io/b/zynaddsubfx/zynaddsubfx.svg))
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) ![](https://shvyac.github.io/b/hydrogen-music/hydrogen.svg) - オープンソースのドラムマシン/パターンシーケンサ（Linux 中心、他 OS ビルドあり）。
-- [Furnace](https://github.com/tildearrow/furnace) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tildearrow/furnace.svg) - 数十種類の音源チップ（メガドライブ、ファミコン、ゲームボーイ、C64、OPL など）をエミュレートする無料オープンソースのマルチシステム・チップチューン・トラッカー。DefleMask モジュール互換。Windows / macOS / Linux。
+- [Furnace](https://github.com/tildearrow/furnace) ![](https://shvyac.github.io/b/tildearrow/furnace.svg) - 数十種類の音源チップ（メガドライブ、ファミコン、ゲームボーイ、C64、OPL など）をエミュレートする無料オープンソースのマルチシステム・チップチューン・トラッカー。DefleMask モジュール互換。Windows / macOS / Linux。
+- [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/surge-synthesizer/shortcircuit-xt.svg) - Surge Synth Team による無料のオープンソース・サンプラー音源。Vember Audio の Shortcircuit を復活させたもの。
 
 ---
 
@@ -118,7 +119,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [Advanced Visualization Studio (AVS)](https://github.com/visbot/vis_avs) ![](https://shvyac.github.io/b/visbot/vis_avs.svg) - Nullsoft による Winamp 用ビジュアライザ。独自エフェクトチェーンを構築可能（オープンソース化された AVS 2.81d のコード）。
 - [G-Force](https://www.soundspectrum.com/g-force/) - Andy O'Meara（SoundSpectrum）による人気ビジュアライザ。精巧で有機的な 3D ビジュアル。
 - [harmony_visualizer](https://github.com/Frieve-A/harmony_visualizer) ![](https://shvyac.github.io/b/Frieve-A/harmony_visualizer.svg) - Frieve-A による、MIDI 入力のハーモニー可視化ツール。
-- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) - ブラウザ上で MP3 から波形やスペクトラムの動画を作成。元の MP3 音声を再エンコードせずに MP4 に書き出せます（5 分・24 MB まで）。
+- [MV Buddy](https://mvbuddy.com/guides/audio-visualizer) ![](https://shvyac.github.io/b/new.svg) - ブラウザ上で MP3 から波形やスペクトラムの動画を作成。元の MP3 音声を再エンコードせずに MP4 に書き出せます（5 分・24 MB まで）。
 
 ---
 
@@ -135,13 +136,15 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [Frieve's Sound Toolbox](https://github.com/Frieve-A/sound_toolbox) ![](https://shvyac.github.io/b/Frieve-A/sound_toolbox.svg) - Frieve-A によるブラウザ上のサウンド関連ツール集。プレビュープレーヤー、ABX テスター、デジタルサンプリングビジュアライザーなど。
 - [DIP Bench](https://github.com/Frieve-A/dipbench) ![](https://shvyac.github.io/b/Frieve-A/dipbench.svg) - Frieve-A によるデジタルピアノのベンチマークツール。
 - [Audio Review](https://github.com/Frieve-A/audioreview) ![](https://shvyac.github.io/b/Frieve-A/audioreview.svg) - Frieve-A による、ヘッドフォン・スピーカー・アンプなどを客観評価するレビューサイトのソース。
+- [ToneSeam WAV Loop Point Checker](https://toneseam.com/wav-loop-checker/) ![](https://shvyac.github.io/b/new.svg) - WAV のループポイントと MIDI ルートノートをローカルで確認できる無料のブラウザツール。ループマーカーあり・なしの対応テストファイル付き。
+- [NeuralNote](https://github.com/DamRsn/NeuralNote) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/DamRsn/NeuralNote.svg) - ディープラーニングで音声から MIDI へ変換するオープンソース（Apache-2.0）のオーディオプラグイン。
 
 ---
 
 ## DJ・ライブ
 
 - [Mixxx](https://mixxx.org/) - ビートマッチ、エフェクト、MIDI/HID コントローラ、ライブラリ管理を備えた無料オープンソース DJ ソフト。([GitHub](https://github.com/mixxxdj/mixxx) ![](https://shvyac.github.io/b/mixxxdj/mixxx.svg))
-- [Sonic Pi](https://sonic-pi.net/) ![](https://shvyac.github.io/b/new.svg) - コードを書いてリアルタイムに音楽を演奏する、演奏・教育向けの無料オープンソース・ライブコーディング音楽シンセ。2026年8月に v5 をリリース。Windows / macOS / Linux / Raspberry Pi。 ([GitHub](https://github.com/sonic-pi-net/sonic-pi) ![](https://shvyac.github.io/b/sonic-pi-net/sonic-pi.svg))
+- [Sonic Pi](https://sonic-pi.net/) - コードを書いてリアルタイムに音楽を演奏する、演奏・教育向けの無料オープンソース・ライブコーディング音楽シンセ。2026年8月に v5 をリリース。Windows / macOS / Linux / Raspberry Pi。 ([GitHub](https://github.com/sonic-pi-net/sonic-pi) ![](https://shvyac.github.io/b/sonic-pi-net/sonic-pi.svg))
 
 ---
 
@@ -159,7 +162,7 @@ FX スイート、リスニング向けツール、処理チェーン。
 - [JACK](https://jackaudio.org/) - プロ向け低レイテンシ音声接続キット。Linux スタジオグラフの中核として依然重要。
 - [PipeWire](https://pipewire.org/) - PulseAudio と JACK を置き換え/橋渡しできる現代的な Linux マルチメディアサーバー。
 - [SonoBus](https://sonobus.net/) - リモートセッションや共同作業向けの、低レイテンシ P2P ネットワーク音声ストリーミング（OSS、スタンドアロン/プラグイン）。最終リリースは v1.7.2（2023年12月）。([GitHub](https://github.com/sonosaurus/sonobus) ![](https://shvyac.github.io/b/sonosaurus/sonobus.svg))
-- [MicDrop](https://github.com/maskarauder/MicDrop) - Windows 11 のミックスを Wi-Fi 経由で最大4台のスマートフォン（Android・iPhone）に送り、音の違いを確認できるオープンソースのツール。PC 版と開発用ビルドは無料、ストア版は有料。
+- [MicDrop](https://github.com/maskarauder/MicDrop) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/maskarauder/MicDrop.svg) - Windows 11 のミックスを Wi-Fi 経由で最大4台のスマートフォン（Android・iPhone）に送り、音の違いを確認できるオープンソースのツール。PC 版と開発用ビルドは無料、ストア版は有料。
 
 ---
 
@@ -169,8 +172,8 @@ FX スイート、リスニング向けツール、処理チェーン。
 
 - [JUCE](https://juce.com/) - [プラグインホストとフォーマット](#プラグインホストとフォーマット) を参照。
 - [librosa](https://librosa.org/) / [aubio](https://aubio.org/) - [オーディオ解析・メーター](#オーディオ解析メーター) を参照。
-- [Pedalboard](https://spotify.github.io/pedalboard/) ![](https://shvyac.github.io/b/new.svg) - Spotify による、音声の読み書きとスタジオエフェクト適用のための Python ライブラリ。VST3/AU プラグインをホストでき、機械学習のデータ拡張にも使える高速さ。GPL-3.0。 ([GitHub](https://github.com/spotify/pedalboard) ![](https://shvyac.github.io/b/spotify/pedalboard.svg))
-- [FAUST](https://faust.grame.fr/) ![](https://shvyac.github.io/b/new.svg) - GRAME による DSP・音響合成向けの関数型プログラミング言語。C++、Rust、WebAssembly、JSFX などへコンパイルでき、1 つのソースからプラグインやスタンドアロンアプリを生成。 ([GitHub](https://github.com/grame-cncm/faust) ![](https://shvyac.github.io/b/grame-cncm/faust.svg))
+- [Pedalboard](https://spotify.github.io/pedalboard/) - Spotify による、音声の読み書きとスタジオエフェクト適用のための Python ライブラリ。VST3/AU プラグインをホストでき、機械学習のデータ拡張にも使える高速さ。GPL-3.0。 ([GitHub](https://github.com/spotify/pedalboard) ![](https://shvyac.github.io/b/spotify/pedalboard.svg))
+- [FAUST](https://faust.grame.fr/) - GRAME による DSP・音響合成向けの関数型プログラミング言語。C++、Rust、WebAssembly、JSFX などへコンパイルでき、1 つのソースからプラグインやスタンドアロンアプリを生成。 ([GitHub](https://github.com/grame-cncm/faust) ![](https://shvyac.github.io/b/grame-cncm/faust.svg))
 
 ---
 
