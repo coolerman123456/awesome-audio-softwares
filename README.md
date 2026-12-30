@@ -65,7 +65,6 @@ Multitrack or destructive editors for recording, cleanup, podcasts, and file wor
 - [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly audio pitch (±12 st, -31.77 ct 432 Hz), musical key, and pitch-locked BPM (0.5x–2.0x) tool with A/B loop and local WAV/MP3 export; zero server uploads, no signup.
 - [EasyAudio](https://easyaudio.org/) - Free browser audio editor for trimming, removing sections with crossfades, adding fades, and exporting audio or the audio track of videos as MP3 or WAV, with no sign-up.
 
-
 ---
 
 ## Plugin hosts & formats
